@@ -1,6 +1,6 @@
-# Quotenradar · Öffentliche Erfolgsbilanz
+# Quotenradar · Erfolgsbilanz
 
-Testphase – virtuelle Einsätze, 1 Einheit pro Tipp. Die Bilanz läuft seit 2026-12-04; frühere
+Testphase · virtuelle Einsätze, 1 Einheit pro Tipp. Die Bilanz läuft seit 2026-12-04; frühere
 Tipps werden nicht nachträglich veröffentlicht, weil sie nicht beweisbar wären.
 
 ## So funktioniert die Fälschungssicherheit (Commit-Reveal)
@@ -22,5 +22,5 @@ text = json.dumps(record, sort_keys=True, separators=(",", ":"), ensure_ascii=Fa
 print(hashlib.sha256((salt + text).encode("utf-8")).hexdigest())
 ```
 
-`data.json` enthält alle Tipps maschinenlesbar. Keine Gewinnversprechen. Vergangene Ergebnisse sind keine Garantie.
+`data.json` enthält alle Tipps maschinenlesbar, `pruefen.html` die ausführliche Erklärung samt Prüf-Werkzeug. Keine Gewinnversprechen. Vergangene Ergebnisse sind keine Garantie.
 18+ · Wetten kann süchtig machen.

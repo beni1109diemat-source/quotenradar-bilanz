@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quotenradar · Öffentliche Erfolgsbilanz</title><style>
+<title>Quotenradar · Erfolgsbilanz</title><style>
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:#F6F7F9;color:#111827;font-family:"Segoe UI",-apple-system,system-ui,sans-serif;font-size:16px;
@@ -46,13 +46,21 @@ h2{font-size:18px;font-weight:600;margin:28px 2px 10px}
 .how ul{margin:8px 0 0;padding-left:20px}.how li{margin:6px 0}
 footer{color:#6B7280;font-size:13px;text-align:center;margin-top:24px}
 
-.hash{font-family:Consolas,"Courier New",monospace;font-size:12px;color:#6B7280;overflow-wrap:anywhere}
-.lock{color:#6B7280}
 .pill.open{background:#F3F4F6;color:#6B7280}
 .tag{display:inline-block;background:#FEF3C7;color:#92400E;border-radius:999px;padding:1px 8px;font-size:12px;font-weight:600;margin-left:6px}
 .tip{padding:14px 18px;border-top:1px solid #E5E7EB}
 .tip:first-child{border-top:0}
 .tip .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.lock{color:#6B7280}
+.ok{color:#16A34A;font-size:12px}
+.chart{padding:16px 18px 10px}
+.chart svg{width:100%;height:auto;display:block}
+.chart text{font-family:inherit;font-size:11px;fill:#6B7280}
+.back{display:inline-block;margin-bottom:12px;color:#2563EB;text-decoration:none;font-size:14px}
+footer a{color:#6B7280}
+.link{display:block;margin:20px 0 14px;text-align:center;font-size:14px}
+.link a{color:#2563EB}
+.hash{font-family:Consolas,"Courier New",monospace;font-size:12px;color:#6B7280;overflow-wrap:anywhere}
 .nr{color:#6B7280;font-size:13px}
 details{margin-top:8px;font-size:14px}
 summary{cursor:pointer;color:#2563EB}
@@ -63,53 +71,17 @@ textarea,input{width:100%;font:inherit;font-size:14px;border:1px solid #E5E7EB;b
 background:#fff;color:#111827}
 textarea{min-height:130px;font-family:Consolas,"Courier New",monospace;font-size:12px}
 #out{margin-top:10px;font-weight:600}
-.tiles .wide{grid-column:1/-1}
 </style></head>
 <body><div class="wrap">
-<header><h1>Quotenradar · Öffentliche Erfolgsbilanz</h1><span class="badge">Testphase – virtuelle Einsätze, 1 Einheit pro Tipp</span></header>
-<p class="intro">Jeder Tipp wird vor dem Anpfiff versiegelt veröffentlicht und erst nach dem Anpfiff aufgedeckt. So kann nachträglich nichts geändert oder weggelassen werden – auch Verluste stehen hier.</p>
-<div class="card"><div class="label">Startdatum</div><div class="w">Die Bilanz läuft seit 04.12.2026.</div>
-<div class="sub">Frühere Tipps werden bewusst nicht nachträglich veröffentlicht – sie wären nicht beweisbar.</div></div>
+<header><h1>Quotenradar · Erfolgsbilanz</h1><span class="badge">Testphase · virtuelle Einsätze</span></header>
+<p class="intro">Jeder Tipp wird vor dem Anpfiff versiegelt veröffentlicht und kann danach nicht mehr verändert werden – auch nicht von uns. Auch verlorene Tipps bleiben sichtbar.</p>
 <div class="tiles">
-<div class="card"><div class="label">Tipps gesamt</div><div class="num">0</div></div>
-<div class="card"><div class="label">Trefferquote</div><div class="num">–</div><div class="sub">0 von 0 abgerechnet</div></div>
-<div class="card"><div class="label">Ergebnis in Einheiten</div><div class="num ">–</div></div>
-<div class="card"><div class="label">ROI</div><div class="num ">–</div></div>
-</div>
-<div class="sub" style="margin:-2px 2px 8px">1 Einheit = 1 virtueller Einsatz pro Tipp. ROI = Ergebnis geteilt durch die Zahl der abgerechneten Tipps. Bei so wenigen abgerechneten Tipps sagen die Zahlen noch wenig aus.</div>
+<div class="card"><div class="label">Tipps</div><div class="num">0</div></div>
+<div class="card"><div class="label">Trefferquote</div><div class="num">–</div></div>
+<div class="card"><div class="label">Gewinn in Einheiten</div><div class="num ">–</div></div>
+<div class="card"><div class="label">seit</div><div class="num">04.12.2026</div></div>
+</div><div class="sub" style="margin:-2px 2px 8px">Noch wenige Tipps – Zahlen werden mit der Zeit aussagekräftiger.</div>
 <h2>Alle Tipps</h2>
-<div class="card tbl"><div class="empty">Noch keine Tipps seit dem Start. Sobald ein Tipp entsteht, erscheint er hier – zuerst versiegelt.</div></div>
-<h2>So prüfst du jeden Tipp</h2>
-<div class="card how"><div>Vor dem Anpfiff steht hier nur ein „Fingerabdruck“ (Hash) des Tipps. Er lässt sich nicht zurückrechnen,
-ist aber eindeutig: Ändert sich am Tipp auch nur ein Zeichen, entsteht ein völlig anderer Hash.</div>
-<ul><li>Vor dem Anpfiff: Hash, Sportart und Anpfiffzeit stehen öffentlich. Der Zeitpunkt der Veröffentlichung steht im öffentlichen
-Änderungsverlauf des Repositorys (GitHub, „Commits“).</li>
-<li>Nach dem Anpfiff: Der komplette Datensatz und ein Zufallswert („Salt“) werden aufgedeckt.</li>
-<li>Du rechnest nach: Hash = SHA-256 aus Salt und Datensatz. Stimmt er mit dem Hash von vorher überein, wurde nichts verändert.</li>
-<li>Nach der Abrechnung: Ergebnis und Gewinn in Einheiten werden ergänzt.</li></ul>
-<div class="sub" style="margin-top:8px">Genaue Schreibweise: Der Datensatz wird als JSON mit alphabetisch sortierten Schlüsseln,
-ohne Leerzeichen, als UTF-8-Text gehasht; davor steht der Salt.</div></div>
-<div class="card" id="check"><div class="w">Prüf-Werkzeug</div>
-<div class="sub">Läuft komplett in deinem Browser, es wird nichts übertragen. Mit „Jetzt prüfen“ bei einem Tipp füllst du die Felder automatisch.</div>
-<label class="label">Datensatz (JSON)</label><textarea id="rec" spellcheck="false" placeholder='{"league":"…","match":"…",…}'></textarea>
-<label class="label">Salt</label><input id="salt" spellcheck="false">
-<label class="label">Veröffentlichter Hash (optional – sonst wird in der Liste gesucht)</label><input id="want" spellcheck="false">
-<button onclick="check()">Prüfen</button><div id="out"></div></div>
-<footer><div>Keine Gewinnversprechen. Vergangene Ergebnisse sind keine Garantie. 18+ · Wetten kann süchtig machen.</div><div style="margin-top:6px">Aktualisiert: 04.12. 19:04 (Wien)</div></footer>
-</div><script>
-async function sha256(s){const b=new TextEncoder().encode(s);const h=await crypto.subtle.digest('SHA-256',b);
-return [...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,'0')).join('')}
-function canon(v){if(Array.isArray(v))return '['+v.map(canon).join(',')+']';
-if(v&&typeof v==='object')return '{'+Object.keys(v).sort().map(k=>JSON.stringify(k)+':'+canon(v[k])).join(',')+'}';
-return JSON.stringify(v)}
-async function check(){const out=document.getElementById('out');out.className='';
-try{const rec=JSON.parse(document.getElementById('rec').value);const salt=document.getElementById('salt').value.trim();
-const want=document.getElementById('want').value.trim().toLowerCase();const got=await sha256(salt+canon(rec));
-const known=[...document.querySelectorAll('[data-hash]')].some(e=>e.dataset.hash===got);
-if(want){out.textContent=got===want?'✓ Stimmt überein: Der Datensatz passt zum veröffentlichten Hash.':'✗ Weicht ab: Der Datensatz passt NICHT zum Hash. Berechnet: '+got;
-out.className=got===want?'pos':'neg'}
-else{out.textContent=(known?'✓ Dieser Hash steht in der Liste oben: ':'✗ Dieser Hash steht nicht in der Liste oben: ')+got;out.className=known?'pos':'neg'}}
-catch(e){out.textContent='✗ Der Datensatz ist kein gültiges JSON.';out.className='neg'}}
-function fill(b){document.getElementById('rec').value=b.dataset.rec;document.getElementById('salt').value=b.dataset.salt;
-document.getElementById('want').value=b.dataset.hash;document.getElementById('check').scrollIntoView({behavior:'smooth'});check()}
-</script></body></html>
+<div class="card tbl"><div class="empty">Noch keine Tipps seit dem Start. Sobald ein Tipp entsteht, erscheint er hier.</div></div>
+<div class="link"><a href="pruefen.html">Für Technik-Interessierte: So kannst du es selbst nachprüfen</a></div>
+<footer><div>Keine Gewinnversprechen. Vergangene Ergebnisse sind keine Garantie. 18+ · Wetten kann süchtig machen.</div><div style="margin-top:6px">Aktualisiert: 04.12.2026 19:46</div></footer></div></body></html>
