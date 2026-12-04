@@ -95,7 +95,7 @@ ohne Leerzeichen, als UTF-8-Text gehasht; davor steht der Salt.</div></div>
 <label class="label">Salt</label><input id="salt" spellcheck="false">
 <label class="label">Veröffentlichter Hash (optional – sonst wird in der Liste gesucht)</label><input id="want" spellcheck="false">
 <button onclick="check()">Prüfen</button><div id="out"></div></div>
-<footer><div>Keine Gewinnversprechen. Vergangene Ergebnisse sind keine Garantie. 18+ · Wetten kann süchtig machen.</div><div style="margin-top:6px">Aktualisiert: 04.12. 19:03 (Wien)</div></footer>
+<footer><div>Keine Gewinnversprechen. Vergangene Ergebnisse sind keine Garantie. 18+ · Wetten kann süchtig machen.</div><div style="margin-top:6px">Aktualisiert: 04.12. 19:04 (Wien)</div></footer>
 </div><script>
 async function sha256(s){const b=new TextEncoder().encode(s);const h=await crypto.subtle.digest('SHA-256',b);
 return [...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,'0')).join('')}
