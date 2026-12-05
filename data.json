@@ -1,8 +1,8 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-05T16:10:15Z",
+ "generated_utc": "2026-12-05T16:58:03Z",
  "stats": {
-  "tips": 3,
+  "tips": 7,
   "settled": 0,
   "won": 0,
   "hit_rate": null,
@@ -11,6 +11,30 @@
   "late": 0
  },
  "tips": [
+  {
+   "nr": 7,
+   "hash": "5b6c043bf6de43f9acf9539e96eface65e9fdb62d5f33775b2085ec593956e17",
+   "sport": "Fußball",
+   "kickoff_utc": "2026-12-12T15:00:00Z"
+  },
+  {
+   "nr": 6,
+   "hash": "f4dfe3a54c2a82d96f170c874fce6ede57741bda40a29312e5315797f5f58057",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-06T15:30:00Z"
+  },
+  {
+   "nr": 5,
+   "hash": "a77bf579604a710a78287ecb0621d349193944a1c5a5f1d06e07dcf754e7031a",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-06T15:30:00Z"
+  },
+  {
+   "nr": 4,
+   "hash": "e9c0944db4d77e21199350c5e1c384f943385d82211991ff180d6e1e51e115fe",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-06T13:00:00Z"
+  },
   {
    "nr": 3,
    "hash": "7f5a4a17255f67a9882e8354809caca3a54b3c3b7745171e231070efbd196efa",
