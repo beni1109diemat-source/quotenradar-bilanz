@@ -1,6 +1,6 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-05T08:58:04Z",
+ "generated_utc": "2026-12-05T16:10:15Z",
  "stats": {
   "tips": 3,
   "settled": 0,
@@ -15,7 +15,19 @@
    "nr": 3,
    "hash": "7f5a4a17255f67a9882e8354809caca3a54b3c3b7745171e231070efbd196efa",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-05T15:00:00Z"
+   "kickoff_utc": "2026-12-05T15:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-05T15:00:00Z",
+    "league": "Liiga",
+    "match": "SaiPa Lappeenranta – Jukurit Mikkeli",
+    "odds": "4.50",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-05T08:58:17Z",
+    "sport": "Eishockey"
+   },
+   "salt": "4452112fabe970f9c347d8cf7761908f",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 2,
