@@ -1,13 +1,13 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-06T20:45:06Z",
+ "generated_utc": "2026-12-06T22:45:21Z",
  "stats": {
   "tips": 11,
-  "settled": 7,
+  "settled": 8,
   "won": 3,
-  "hit_rate": 42.9,
-  "units": 7.0,
-  "roi": 100.0,
+  "hit_rate": 37.5,
+  "units": 6.0,
+  "roi": 75.0,
   "late": 0
  },
  "tips": [
@@ -27,7 +27,8 @@
    },
    "salt": "3c4aacb167e63b1e75e4dceefa947435",
    "late": false,
-   "result": "open"
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 10,
@@ -52,7 +53,19 @@
    "nr": 9,
    "hash": "47e36cd68511a50ff693a822f88432e5e68d0ba46dca21e0b4cd78e7ff4a1c32",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-06T22:00:00Z"
+   "kickoff_utc": "2026-12-06T22:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-06T22:00:00Z",
+    "league": "NHL",
+    "match": "St. Louis Blues – Nashville Predators",
+    "odds": "3.25",
+    "pick": "Sieg Nashville Predators (nach 60 Min.)",
+    "placed_utc": "2026-12-06T08:58:21Z",
+    "sport": "Eishockey"
+   },
+   "salt": "ac477388c03081d7ef1e241b79496d1f",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 8,
