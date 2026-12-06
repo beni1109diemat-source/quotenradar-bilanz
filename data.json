@@ -1,13 +1,13 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-06T16:58:09Z",
+ "generated_utc": "2026-12-06T18:15:14Z",
  "stats": {
   "tips": 11,
-  "settled": 3,
-  "won": 1,
-  "hit_rate": 33.3,
-  "units": 1.5,
-  "roi": 50.0,
+  "settled": 6,
+  "won": 3,
+  "hit_rate": 50.0,
+  "units": 8.0,
+  "roi": 133.3,
   "late": 0
  },
  "tips": [
@@ -21,7 +21,19 @@
    "nr": 10,
    "hash": "ba3901ae04f224a5725e914f89347139ab7957c2dda1d3def35335405a124f3f",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-06T18:00:00Z"
+   "kickoff_utc": "2026-12-06T18:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-06T18:00:00Z",
+    "league": "DEL",
+    "match": "Iserlohn Roosters – Straubing Tigers",
+    "odds": "4.50",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-06T08:58:21Z",
+    "sport": "Eishockey"
+   },
+   "salt": "fab6ea1462177982235fd36ab144daed",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 9,
@@ -70,7 +82,8 @@
    },
    "salt": "8dec4b093bdbbaf3d92861a0d58bdcf1",
    "late": false,
-   "result": "open"
+   "result": "won",
+   "units": 3.5
   },
   {
    "nr": 5,
@@ -88,7 +101,8 @@
    },
    "salt": "1458ddc6c6d7f9c1f1380f584fb3588a",
    "late": false,
-   "result": "open"
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 4,
@@ -162,7 +176,8 @@
    },
    "salt": "79277601fcd7140a319ddbe107976a5c",
    "late": false,
-   "result": "open"
+   "result": "won",
+   "units": 4.0
   }
  ]
 }
