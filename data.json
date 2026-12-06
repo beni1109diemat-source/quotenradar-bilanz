@@ -1,13 +1,13 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-06T08:58:09Z",
+ "generated_utc": "2026-12-06T15:45:22Z",
  "stats": {
   "tips": 11,
-  "settled": 1,
+  "settled": 3,
   "won": 1,
-  "hit_rate": 100.0,
-  "units": 3.5,
-  "roi": 350.0,
+  "hit_rate": 33.3,
+  "units": 1.5,
+  "roi": 50.0,
   "late": 0
  },
  "tips": [
@@ -33,7 +33,20 @@
    "nr": 8,
    "hash": "d581bb1ff38a68ac5fe28420a1e9b15055400d6681bcbc2b1ea99494dfce910f",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-06T13:00:00Z"
+   "kickoff_utc": "2026-12-06T13:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-06T13:00:00Z",
+    "league": "DEL",
+    "match": "Augsburger Panther – ERC Ingolstadt",
+    "odds": "4.50",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-06T08:58:21Z",
+    "sport": "Eishockey"
+   },
+   "salt": "be28f010408676c41194241643d12fca",
+   "late": false,
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 7,
@@ -45,19 +58,56 @@
    "nr": 6,
    "hash": "f4dfe3a54c2a82d96f170c874fce6ede57741bda40a29312e5315797f5f58057",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-06T15:30:00Z"
+   "kickoff_utc": "2026-12-06T15:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-06T15:30:00Z",
+    "league": "DEL",
+    "match": "Grizzlys Wolfsburg – Lowen Frankfurt",
+    "odds": "4.50",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-05T08:58:17Z",
+    "sport": "Eishockey"
+   },
+   "salt": "8dec4b093bdbbaf3d92861a0d58bdcf1",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 5,
    "hash": "a77bf579604a710a78287ecb0621d349193944a1c5a5f1d06e07dcf754e7031a",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-06T15:30:00Z"
+   "kickoff_utc": "2026-12-06T15:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-06T15:30:00Z",
+    "league": "DEL",
+    "match": "Eisbaren Berlin – Kolner Haie",
+    "odds": "4.50",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-05T08:58:17Z",
+    "sport": "Eishockey"
+   },
+   "salt": "1458ddc6c6d7f9c1f1380f584fb3588a",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 4,
    "hash": "e9c0944db4d77e21199350c5e1c384f943385d82211991ff180d6e1e51e115fe",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-06T13:00:00Z"
+   "kickoff_utc": "2026-12-06T13:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-06T13:00:00Z",
+    "league": "DEL",
+    "match": "Schwenninger Wild Wings – Nuremberg Ice Tigers",
+    "odds": "4.25",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-05T08:58:17Z",
+    "sport": "Eishockey"
+   },
+   "salt": "7f1f644d2a247a46a3cfcb087005ec7e",
+   "late": false,
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 3,
@@ -82,13 +132,37 @@
    "nr": 2,
    "hash": "99d3846394de7231e455e449e5f7c56d4df1fe873675dd3837792c81afc96db7",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-06T15:30:00Z"
+   "kickoff_utc": "2026-12-06T15:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-06T15:30:00Z",
+    "league": "DEL",
+    "match": "Red Bull Munich – Fischtown Pinguins",
+    "odds": "5.00",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-05T08:58:17Z",
+    "sport": "Eishockey"
+   },
+   "salt": "5593a7a71d6bfeeaeae6da98ce5f46e5",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 1,
    "hash": "f5f02e33bbae7886b1a0d571002ea201d42e5670d2d2cff0c3803dbad6939037",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-06T15:30:00Z"
+   "kickoff_utc": "2026-12-06T15:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-06T15:30:00Z",
+    "league": "DEL",
+    "match": "Krefeld Pinguine – Adler Mannheim",
+    "odds": "5.00",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-05T08:58:17Z",
+    "sport": "Eishockey"
+   },
+   "salt": "79277601fcd7140a319ddbe107976a5c",
+   "late": false,
+   "result": "open"
   }
  ]
 }
