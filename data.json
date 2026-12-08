@@ -1,6 +1,6 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-08T09:00:28Z",
+ "generated_utc": "2026-12-08T16:58:08Z",
  "stats": {
   "tips": 17,
   "settled": 10,
@@ -34,7 +34,19 @@
    "nr": 16,
    "hash": "8282c064e310c99f745aae1934ea81b7691e73d8538dda8ae8da3b88a56ef8d5",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-08T16:30:00Z"
+   "kickoff_utc": "2026-12-08T16:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-08T16:30:00Z",
+    "league": "Liiga",
+    "match": "Tappara Tampere – Pelicans Lahti",
+    "odds": "4.25",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-07T19:34:21Z",
+    "sport": "Eishockey"
+   },
+   "salt": "7e58c01409b83169f274c1f4679cc28e",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 15,
@@ -46,13 +58,37 @@
    "nr": 14,
    "hash": "21528ab91aa8a7ab827291158252f6fd76db30aace8b5033de92dffe09e6f2e1",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-08T16:30:00Z"
+   "kickoff_utc": "2026-12-08T16:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-08T16:30:00Z",
+    "league": "Liiga",
+    "match": "HIFK Helsinki – Vaasan Sport",
+    "odds": "4.50",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-07T19:34:21Z",
+    "sport": "Eishockey"
+   },
+   "salt": "6ad70e058f733cf78decb2f9ed94e134",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 13,
    "hash": "e866defd57f275a720017e9febd473e4adf836134bfab5cf2e1b6ce2861465c9",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-08T16:30:00Z"
+   "kickoff_utc": "2026-12-08T16:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-08T16:30:00Z",
+    "league": "Liiga",
+    "match": "JYP Jyvaskyla – TPS Turku",
+    "odds": "4.50",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-07T19:34:21Z",
+    "sport": "Eishockey"
+   },
+   "salt": "bff83ef22df12c8488c3a03fc66449f5",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 12,
