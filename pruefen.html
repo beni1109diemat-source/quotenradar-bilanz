@@ -28,6 +28,9 @@ h1 span{color:#E8441A;display:block}
 .label{font-size:11px;color:#9A958B;text-transform:uppercase;letter-spacing:.4px}
 .num{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:30px;font-weight:600;line-height:1.15;margin-top:4px;color:#F4F1EA;overflow-wrap:anywhere}
 .num.date{font-size:24px;white-space:nowrap}
+.board>.wide{grid-column:1/-1}
+.num{white-space:nowrap}
+.num.xl{font-size:40px}
 .num.pos{color:#4ADE80}.num.neg{color:#F87171}.num.amber{color:#FFB547}
 .few{font-size:11px;text-transform:uppercase;color:#6B665C;margin:8px 0 0}
 h2{font-weight:900;font-size:clamp(24px,4vw,34px);letter-spacing:-.8px;text-transform:uppercase;line-height:1;margin:46px 0 14px}
@@ -62,6 +65,8 @@ footer a{color:#6B665C}
  .board{grid-template-columns:repeat(4,1fr);padding:26px 28px}
  .board>div+div{border-left:1px solid #2B2B2B;padding-left:20px}
  .num{font-size:38px}
+ .board>.wide{grid-column:auto}
+ .num.xl{font-size:clamp(30px,3.2vw,42px)}
  .num.date{font-size:clamp(22px,2.6vw,32px)}
  .tip{display:grid;grid-template-columns:1fr auto;column-gap:24px;align-items:center;padding:16px 4px}
  .tip .top{display:contents}
@@ -96,7 +101,7 @@ ist aber eindeutig: Ändert sich am Tipp auch nur ein Zeichen, entsteht ein völ
 <ul><li>Vor dem Anpfiff: Hash, Sportart und Anpfiffzeit stehen öffentlich.</li>
 <li>Nach dem Anpfiff: Der komplette Datensatz und ein Zufallswert („Salt“) werden aufgedeckt.</li>
 <li>Du rechnest nach: Hash = SHA-256 aus Salt und Datensatz. Stimmt er mit dem Hash von vorher überein, wurde nichts verändert.</li>
-<li>Nach der Abrechnung: Ergebnis und Gewinn in Einheiten werden ergänzt.</li></ul>
+<li>Nach der Abrechnung: Ergebnis und Gewinn in Einheiten (1 Einheit = 1 Einsatz, im Beispiel 10 €) werden ergänzt.</li></ul>
 <div class="sub" style="margin-top:8px">Genaue Schreibweise: Der Datensatz wird als JSON mit alphabetisch sortierten Schlüsseln,
 ohne Leerzeichen, als UTF-8-Text gehasht; davor steht der Salt.</div></div>
 <div class="card how"><div class="w">Beweis für den Zeitpunkt</div>
