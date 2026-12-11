@@ -1,13 +1,13 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-11T17:00:08Z",
+ "generated_utc": "2026-12-11T19:15:07Z",
  "stats": {
   "tips": 29,
-  "settled": 14,
+  "settled": 18,
   "won": 4,
-  "hit_rate": 28.6,
-  "units": 4.25,
-  "roi": 30.4,
+  "hit_rate": 22.2,
+  "units": 0.25,
+  "roi": 1.4,
   "late": 0
  },
  "tips": [
@@ -27,7 +27,19 @@
    "nr": 27,
    "hash": "f94b954a7c3c4b88f8a90f8ebceaf67e41d87318f905af5c1ca074d898c2b064",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-11T18:30:00Z"
+   "kickoff_utc": "2026-12-11T18:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-11T18:30:00Z",
+    "league": "DEL",
+    "match": "Iserlohn Roosters – Fischtown Pinguins",
+    "odds": "4.25",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-11T09:00:47Z",
+    "sport": "Eishockey"
+   },
+   "salt": "2b26b6a372afedb3db319fe947aafa55",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 26,
@@ -45,7 +57,8 @@
    },
    "salt": "e7ad2990f14181d9edeaae4e6f981239",
    "late": false,
-   "result": "open"
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 25,
@@ -69,7 +82,8 @@
    },
    "salt": "2c17ca670f4d1ae1041569c383f681f0",
    "late": false,
-   "result": "open"
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 23,
@@ -99,7 +113,8 @@
    },
    "salt": "a50bcd38dcc5812e660f465220bdcb8e",
    "late": false,
-   "result": "open"
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 20,
@@ -117,13 +132,26 @@
    },
    "salt": "7ebac51f7e4b3958ea15013ebc7cd45e",
    "late": false,
-   "result": "open"
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 19,
    "hash": "a1e919666b8ba321d33712b07057b842d5a9dfe51fc2abacb676114a79c3edb6",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-11T18:30:00Z"
+   "kickoff_utc": "2026-12-11T18:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-11T18:30:00Z",
+    "league": "DEL",
+    "match": "Kolner Haie – Augsburger Panther",
+    "odds": "5.00",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-11T09:00:47Z",
+    "sport": "Eishockey"
+   },
+   "salt": "5a52237ce4a3ab48b17ed273bc871a10",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 18,
