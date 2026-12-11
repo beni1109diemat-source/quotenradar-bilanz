@@ -1,8 +1,8 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-11T09:00:38Z",
+ "generated_utc": "2026-12-11T17:00:08Z",
  "stats": {
-  "tips": 28,
+  "tips": 29,
   "settled": 14,
   "won": 4,
   "hit_rate": 28.6,
@@ -11,6 +11,12 @@
   "late": 0
  },
  "tips": [
+  {
+   "nr": 29,
+   "hash": "fac586ca87247c7fa8ae1eeeb1527ed7cba180ae3a393ce97232ea85d8b2acc7",
+   "sport": "Fußball",
+   "kickoff_utc": "2026-12-13T19:45:00Z"
+  },
   {
    "nr": 28,
    "hash": "c30fe7ef0c74ab20099b0e08df24bb3f1ff7858e96da040775ab3353fc11416d",
@@ -27,7 +33,19 @@
    "nr": 26,
    "hash": "3eccf4be44cd33b0e9b02ac43af65ebddc23e0130696431981c114c4ecb43290",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-11T16:30:00Z"
+   "kickoff_utc": "2026-12-11T16:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-11T16:30:00Z",
+    "league": "Liiga",
+    "match": "SaiPa Lappeenranta – KalPa Hockey",
+    "odds": "4.50",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-11T09:00:47Z",
+    "sport": "Eishockey"
+   },
+   "salt": "e7ad2990f14181d9edeaae4e6f981239",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 25,
@@ -39,7 +57,19 @@
    "nr": 24,
    "hash": "a0bceaed35a3bb461a9f7f6cebfb980d9a70b5b111b2d1e10e92df202bdeca75",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-11T16:30:00Z"
+   "kickoff_utc": "2026-12-11T16:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-11T16:30:00Z",
+    "league": "Liiga",
+    "match": "Lukko Rauma – Assat Pori",
+    "odds": "4.50",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-11T09:00:47Z",
+    "sport": "Eishockey"
+   },
+   "salt": "2c17ca670f4d1ae1041569c383f681f0",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 23,
@@ -57,13 +87,37 @@
    "nr": 21,
    "hash": "a37e756306d6aa3ae2b1c57ae89ebb98e3c22f916a84304c518cf22b09d71457",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-11T16:30:00Z"
+   "kickoff_utc": "2026-12-11T16:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-11T16:30:00Z",
+    "league": "Liiga",
+    "match": "Vaasan Sport – Jukurit Mikkeli",
+    "odds": "4.00",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-11T09:00:47Z",
+    "sport": "Eishockey"
+   },
+   "salt": "a50bcd38dcc5812e660f465220bdcb8e",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 20,
    "hash": "861852133d9299f3455d55fa636aa8dcf6f4a8188227496068adcc06be60514c",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-11T16:30:00Z"
+   "kickoff_utc": "2026-12-11T16:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-11T16:30:00Z",
+    "league": "Liiga",
+    "match": "TPS Turku – Tappara Tampere",
+    "odds": "4.00",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-11T09:00:47Z",
+    "sport": "Eishockey"
+   },
+   "salt": "7ebac51f7e4b3958ea15013ebc7cd45e",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 19,
