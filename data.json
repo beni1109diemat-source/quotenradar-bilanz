@@ -1,6 +1,6 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-12T19:40:02Z",
+ "generated_utc": "2026-12-12T21:55:08Z",
  "stats": {
   "tips": 34,
   "settled": 21,
@@ -119,7 +119,7 @@
    },
    "salt": "85271f3dd70f08f99992610e40070c78",
    "late": false,
-   "result": "open"
+   "result": "none"
   },
   {
    "nr": 24,
@@ -156,7 +156,7 @@
    },
    "salt": "a71e9cdb335f3b1d22fa9689f06d699c",
    "late": false,
-   "result": "open"
+   "result": "none"
   },
   {
    "nr": 22,
@@ -174,7 +174,7 @@
    },
    "salt": "9ac776e8ec1595293a4cced63f0a5300",
    "late": false,
-   "result": "open"
+   "result": "none"
   },
   {
    "nr": 21,
