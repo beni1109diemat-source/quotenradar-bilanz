@@ -1,13 +1,13 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-12T17:10:02Z",
+ "generated_utc": "2026-12-12T17:45:03Z",
  "stats": {
   "tips": 34,
-  "settled": 20,
+  "settled": 21,
   "won": 4,
-  "hit_rate": 20.0,
-  "units": -1.75,
-  "roi": -8.8,
+  "hit_rate": 19.0,
+  "units": -2.75,
+  "roi": -13.1,
   "late": 0
  },
  "tips": [
@@ -45,7 +45,8 @@
    },
    "salt": "7620f2a0e4bd70fd5a072f0d671d6efe",
    "late": false,
-   "result": "open"
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 30,
@@ -106,7 +107,19 @@
    "nr": 25,
    "hash": "e7286220a4c847e59eff740faa1ed127042a3a4b7476ea67b26c803a261b5942",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-12T17:30:00Z"
+   "kickoff_utc": "2026-12-12T17:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-12T17:30:00Z",
+    "league": "ICE Hockey League",
+    "match": "EC Graz 99Ers – Red Bull Salzburg",
+    "odds": "3.10",
+    "pick": "Sieg Red Bull Salzburg (nach 60 Min.)",
+    "placed_utc": "2026-12-11T09:00:47Z",
+    "sport": "Eishockey"
+   },
+   "salt": "85271f3dd70f08f99992610e40070c78",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 24,
@@ -149,7 +162,19 @@
    "nr": 22,
    "hash": "19c8e032ac66eb19d1124cb00c18208117e13c9bfc349b774a9c3cbd40200b56",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-12T17:30:00Z"
+   "kickoff_utc": "2026-12-12T17:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-12T17:30:00Z",
+    "league": "ICE Hockey League",
+    "match": "EC Graz 99Ers – Red Bull Salzburg",
+    "odds": "2.40",
+    "pick": "Sieg Red Bull Salzburg (inkl. Verlängerung)",
+    "placed_utc": "2026-12-11T09:00:47Z",
+    "sport": "Eishockey"
+   },
+   "salt": "9ac776e8ec1595293a4cced63f0a5300",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 21,
