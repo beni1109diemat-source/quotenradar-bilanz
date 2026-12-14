@@ -1,13 +1,13 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-13T08:58:07Z",
+ "generated_utc": "2026-12-14T19:11:32Z",
  "stats": {
   "tips": 41,
-  "settled": 24,
-  "won": 5,
-  "hit_rate": 20.8,
-  "units": -2.55,
-  "roi": -10.6,
+  "settled": 31,
+  "won": 6,
+  "hit_rate": 19.4,
+  "units": -6.7,
+  "roi": -21.6,
   "late": 0
  },
  "tips": [
@@ -15,37 +15,114 @@
    "nr": 41,
    "hash": "dc65468a29051142cbe908b551b5f864643d14679ba8ab6e7871db7769c35a21",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-13T16:30:00Z"
+   "kickoff_utc": "2026-12-13T16:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-13T16:30:00Z",
+    "league": "ICE Hockey League",
+    "match": "EC Villacher SV – Pioneers Vorarlberg",
+    "odds": "1.64",
+    "pick": "Sieg EC Villacher SV (nach 60 Min.)",
+    "placed_utc": "2026-12-13T08:58:14Z",
+    "sport": "Eishockey"
+   },
+   "salt": "d2a1b3bc76f8a48fd803084cc0ea817c",
+   "late": false,
+   "result": "none"
   },
   {
    "nr": 40,
    "hash": "bb99fcaf775182dc1c1f9995e50d870f48d1138981bd8a30c8757fcd8a5e8f3a",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-13T15:30:00Z"
+   "kickoff_utc": "2026-12-13T15:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-13T15:30:00Z",
+    "league": "DEL",
+    "match": "Adler Mannheim – Nuremberg Ice Tigers",
+    "odds": "1.85",
+    "pick": "Sieg Adler Mannheim (nach 60 Min.)",
+    "placed_utc": "2026-12-13T08:58:14Z",
+    "sport": "Eishockey"
+   },
+   "salt": "76dc81ba54149c0dce54a5df2ec9b772",
+   "late": false,
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 39,
    "hash": "69ae224b9284c2b4f497389b3be85cde42d9a7cd9e7fe57d163601416bb01022",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-13T15:30:00Z"
+   "kickoff_utc": "2026-12-13T15:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-13T15:30:00Z",
+    "league": "DEL",
+    "match": "Straubing Tigers – Schwenninger Wild Wings",
+    "odds": "4.50",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-13T08:58:14Z",
+    "sport": "Eishockey"
+   },
+   "salt": "ad408d0091881c58cba5a8e0baf79f1c",
+   "late": false,
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 38,
    "hash": "f486869a783c4619bd339a19831353aedcb4f9ef941212cda519a132074606ca",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-14T00:00:00Z"
+   "kickoff_utc": "2026-12-14T00:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-14T00:00:00Z",
+    "league": "NHL",
+    "match": "Toronto Maple Leafs – Anaheim Ducks",
+    "odds": "2.85",
+    "pick": "Sieg Anaheim Ducks (nach 60 Min.)",
+    "placed_utc": "2026-12-13T08:58:14Z",
+    "sport": "Eishockey"
+   },
+   "salt": "0230d7eda970ea892fcc9a8b6e4c5d8c",
+   "late": false,
+   "result": "won",
+   "units": 1.85
   },
   {
    "nr": 37,
    "hash": "bbfd7b8cd7bc7ca057b1ef40f7bb0af44f254dab31936e9b3786a25a384248c6",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-13T18:00:00Z"
+   "kickoff_utc": "2026-12-13T18:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-13T18:00:00Z",
+    "league": "DEL",
+    "match": "Augsburger Panther – Iserlohn Roosters",
+    "odds": "4.75",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-13T08:58:14Z",
+    "sport": "Eishockey"
+   },
+   "salt": "c6b2163fd5a5c2e017bb337223820663",
+   "late": false,
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 36,
    "hash": "93a5ba80a8abcf2f611b06aa578c53107510a184f6b179ded4a05e61bb18d479",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-13T23:00:00Z"
+   "kickoff_utc": "2026-12-13T23:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-13T23:00:00Z",
+    "league": "NHL",
+    "match": "New York Rangers – Columbus Blue Jackets",
+    "odds": "3.20",
+    "pick": "Sieg Columbus Blue Jackets (nach 60 Min.)",
+    "placed_utc": "2026-12-13T08:58:14Z",
+    "sport": "Eishockey"
+   },
+   "salt": "8242d8388fe659347d5975f34d1057e5",
+   "late": false,
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 35,
@@ -139,7 +216,20 @@
    "nr": 29,
    "hash": "fac586ca87247c7fa8ae1eeeb1527ed7cba180ae3a393ce97232ea85d8b2acc7",
    "sport": "Fußball",
-   "kickoff_utc": "2026-12-13T19:45:00Z"
+   "kickoff_utc": "2026-12-13T19:45:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-13T19:45:00Z",
+    "league": "Ligue 1",
+    "match": "Lyon – Marseille",
+    "odds": "3.75",
+    "pick": "Unentschieden",
+    "placed_utc": "2026-12-11T17:00:14Z",
+    "sport": "Fußball"
+   },
+   "salt": "bb6f8e9179fd5864b35cc4f2fb62997e",
+   "late": false,
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 28,
@@ -318,7 +408,20 @@
    "nr": 18,
    "hash": "3dc18c60a557900145eb40ded8946f00b9c35841766704bf596cc6a704bd7e2c",
    "sport": "Fußball",
-   "kickoff_utc": "2026-12-13T16:30:00Z"
+   "kickoff_utc": "2026-12-13T16:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-13T16:30:00Z",
+    "league": "Premier League",
+    "match": "Coventry City – Aston Villa",
+    "odds": "3.60",
+    "pick": "Unentschieden",
+    "placed_utc": "2026-12-11T09:00:44Z",
+    "sport": "Fußball"
+   },
+   "salt": "2cd7a79167b7eb162154b1832eb4b387",
+   "late": false,
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 17,
