@@ -1,6 +1,6 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-15T09:08:00Z",
+ "generated_utc": "2026-12-15T17:00:02Z",
  "stats": {
   "tips": 47,
   "settled": 31,
@@ -15,7 +15,19 @@
    "nr": 47,
    "hash": "bfc6acfb3f6d1fd5e12ee76b4dda653ad968c2977af68920fc68a79addbcb71e",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-15T16:30:00Z"
+   "kickoff_utc": "2026-12-15T16:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-15T16:30:00Z",
+    "league": "Liiga",
+    "match": "Ilves Tampere – HPK Hameenlinna",
+    "odds": "4.50",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-15T09:08:03Z",
+    "sport": "Eishockey"
+   },
+   "salt": "663cf18feb268fc06b09dc3156b44a67",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 46,
@@ -45,7 +57,19 @@
    "nr": 42,
    "hash": "aba80dcf8345b097245feff3ba49112ce5d79827ade62d3501693511f637a48e",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-15T16:30:00Z"
+   "kickoff_utc": "2026-12-15T16:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-15T16:30:00Z",
+    "league": "Liiga",
+    "match": "KooKoo – KalPa Hockey",
+    "odds": "4.50",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-15T09:08:03Z",
+    "sport": "Eishockey"
+   },
+   "salt": "04a84f1029099618b7894eaecf173585",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 41,
