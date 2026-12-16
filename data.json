@@ -1,13 +1,13 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-16T17:00:09Z",
+ "generated_utc": "2026-12-16T23:30:48Z",
  "stats": {
   "tips": 55,
-  "settled": 33,
+  "settled": 35,
   "won": 6,
-  "hit_rate": 18.2,
-  "units": -8.7,
-  "roi": -26.4,
+  "hit_rate": 17.1,
+  "units": -10.7,
+  "roi": -30.6,
   "late": 0
  },
  "tips": [
@@ -39,7 +39,19 @@
    "nr": 51,
    "hash": "6bcb89b47a382e850750983dec4601f5e90408c87bf5b30eb2ecbb85ad7eee10",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-16T18:45:00Z"
+   "kickoff_utc": "2026-12-16T18:45:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-16T18:45:00Z",
+    "league": "ICE Hockey League",
+    "match": "Pustertal Wolfe – Red Bull Salzburg",
+    "odds": "2.40",
+    "pick": "Sieg Red Bull Salzburg (inkl. Verlängerung)",
+    "placed_utc": "2026-12-16T09:00:45Z",
+    "sport": "Eishockey"
+   },
+   "salt": "b32bfbee6ecfd1851117995ef1e3e62a",
+   "late": false,
+   "result": "none"
   },
   {
    "nr": 50,
@@ -51,7 +63,19 @@
    "nr": 49,
    "hash": "66042e5d34715ffb51e8e6b2ef3c608562c6404a3fbf010f553ce2bd7eb64f50",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-16T18:45:00Z"
+   "kickoff_utc": "2026-12-16T18:45:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-16T18:45:00Z",
+    "league": "ICE Hockey League",
+    "match": "Pustertal Wolfe – Red Bull Salzburg",
+    "odds": "3.20",
+    "pick": "Sieg Red Bull Salzburg (nach 60 Min.)",
+    "placed_utc": "2026-12-16T09:00:45Z",
+    "sport": "Eishockey"
+   },
+   "salt": "c37fa2e133876efa91e8b379a41e47d1",
+   "late": false,
+   "result": "none"
   },
   {
    "nr": 48,
@@ -94,13 +118,26 @@
    },
    "salt": "7f50e64cd5597ff7577c45fb3ab1b2d8",
    "late": false,
-   "result": "open"
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 45,
    "hash": "37d92ff77905884850caba7cc831ad5b1d1336956f88f2a5bfc82edbef7dbf6f",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-16T18:15:00Z"
+   "kickoff_utc": "2026-12-16T18:15:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-16T18:15:00Z",
+    "league": "ICE Hockey League",
+    "match": "HK Olimpija Ljubljana – Milano HC",
+    "odds": "4.75",
+    "pick": "Sieg Milano HC (nach 60 Min.)",
+    "placed_utc": "2026-12-15T09:08:03Z",
+    "sport": "Eishockey"
+   },
+   "salt": "2910faad6acaf8506c4f48b9c01100c6",
+   "late": false,
+   "result": "none"
   },
   {
    "nr": 44,
@@ -118,7 +155,7 @@
    },
    "salt": "00d3cf43abc7b8e9a7ef28df0c4a06eb",
    "late": false,
-   "result": "open"
+   "result": "none"
   },
   {
    "nr": 43,
@@ -136,7 +173,8 @@
    },
    "salt": "05f3b5214dd7159ba4dfb0bc1cf1fcc1",
    "late": false,
-   "result": "open"
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 42,
