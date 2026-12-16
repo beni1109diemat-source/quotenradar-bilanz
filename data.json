@@ -1,6 +1,6 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-16T09:00:41Z",
+ "generated_utc": "2026-12-16T17:00:09Z",
  "stats": {
   "tips": 55,
   "settled": 33,
@@ -82,7 +82,19 @@
    "nr": 46,
    "hash": "6b26c7a60bef67bb1b9857f98dd28e2f78472966a5bcddd520a1899c7e47aec6",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-16T16:30:00Z"
+   "kickoff_utc": "2026-12-16T16:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-16T16:30:00Z",
+    "league": "Liiga",
+    "match": "Vaasan Sport – JYP Jyvaskyla",
+    "odds": "4.25",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-15T09:08:03Z",
+    "sport": "Eishockey"
+   },
+   "salt": "7f50e64cd5597ff7577c45fb3ab1b2d8",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 45,
@@ -94,13 +106,37 @@
    "nr": 44,
    "hash": "f60852454b0c52d8fe2895768526981df13ee5c6cfdba9f47a60899a02fc8305",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-16T16:30:00Z"
+   "kickoff_utc": "2026-12-16T16:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-16T16:30:00Z",
+    "league": "Liiga",
+    "match": "HIFK Helsinki – Pelicans Lahti",
+    "odds": "4.25",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-15T09:08:03Z",
+    "sport": "Eishockey"
+   },
+   "salt": "00d3cf43abc7b8e9a7ef28df0c4a06eb",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 43,
    "hash": "43631c81a96be5309b1e962b5dca1a4b0d3209d1a767911dc7b66e2ea6280478",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-16T16:30:00Z"
+   "kickoff_utc": "2026-12-16T16:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-16T16:30:00Z",
+    "league": "Liiga",
+    "match": "Jokerit Helsinki – Lukko Rauma",
+    "odds": "4.25",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-15T09:08:03Z",
+    "sport": "Eishockey"
+   },
+   "salt": "05f3b5214dd7159ba4dfb0bc1cf1fcc1",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 42,
