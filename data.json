@@ -1,13 +1,13 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-17T16:58:05Z",
+ "generated_utc": "2026-12-17T19:15:38Z",
  "stats": {
   "tips": 65,
-  "settled": 36,
-  "won": 6,
-  "hit_rate": 16.7,
-  "units": -11.7,
-  "roi": -32.5,
+  "settled": 37,
+  "won": 7,
+  "hit_rate": 18.9,
+  "units": -8.45,
+  "roi": -22.8,
   "late": 0
  },
  "tips": [
@@ -106,7 +106,19 @@
    "nr": 52,
    "hash": "89bb0a4c84eadec3222d2b021abe28513c41f081679ea73c6b2d8476f151b4ce",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-17T18:30:00Z"
+   "kickoff_utc": "2026-12-17T18:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-17T18:30:00Z",
+    "league": "DEL",
+    "match": "ERC Ingolstadt – Kolner Haie",
+    "odds": "2.60",
+    "pick": "Sieg ERC Ingolstadt (nach 60 Min.)",
+    "placed_utc": "2026-12-16T09:00:45Z",
+    "sport": "Eishockey"
+   },
+   "salt": "f296ec2b9ad48371a39d4392e1e4582e",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 51,
@@ -166,7 +178,8 @@
    },
    "salt": "3e07024f593a84425d587084dfb6d59a",
    "late": false,
-   "result": "open"
+   "result": "won",
+   "units": 3.25
   },
   {
    "nr": 47,
