@@ -1,6 +1,6 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-17T08:59:38Z",
+ "generated_utc": "2026-12-17T16:58:05Z",
  "stats": {
   "tips": 65,
   "settled": 36,
@@ -154,7 +154,19 @@
    "nr": 48,
    "hash": "6ff81d40a7692ef3eaa63d99d094f21f60080af91547adb42dbd6abc2c6ccc8f",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-17T16:30:00Z"
+   "kickoff_utc": "2026-12-17T16:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-17T16:30:00Z",
+    "league": "Liiga",
+    "match": "Karpat Oulu – Kiekko-Espoo",
+    "odds": "4.25",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-16T09:00:45Z",
+    "sport": "Eishockey"
+   },
+   "salt": "3e07024f593a84425d587084dfb6d59a",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 47,
