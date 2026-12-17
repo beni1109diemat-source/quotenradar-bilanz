@@ -1,8 +1,8 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-17T04:47:07Z",
+ "generated_utc": "2026-12-17T08:59:38Z",
  "stats": {
-  "tips": 55,
+  "tips": 65,
   "settled": 36,
   "won": 6,
   "hit_rate": 16.7,
@@ -11,6 +11,66 @@
   "late": 0
  },
  "tips": [
+  {
+   "nr": 65,
+   "hash": "13105389a10de1f0dd7a6e23067bdf2911a7a898da2b515479581c835dc9c375",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-18T16:30:00Z"
+  },
+  {
+   "nr": 64,
+   "hash": "7cfd9ab5ac22d7a3de18781dd65a40cf4891624c858c7c1ea2df352b6e2c9f51",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-18T18:30:00Z"
+  },
+  {
+   "nr": 63,
+   "hash": "c605b38477ad66dea602941414ae30b73cded49ef479218c944c6d61b6bae4e0",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-18T16:30:00Z"
+  },
+  {
+   "nr": 62,
+   "hash": "33e2aee2a9bda13a200d399f0077670709584b6fb339fe8f64d2f83bb617d4ca",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-18T16:30:00Z"
+  },
+  {
+   "nr": 61,
+   "hash": "a233528fd08e94237adc47e83712d45306afd36181667cd606291361cccb65b9",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-18T16:30:00Z"
+  },
+  {
+   "nr": 60,
+   "hash": "dd58583d70c691a7c265aba5ebfcf1d0f3e40e5e8d54e4d778003747e1ab4331",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-18T00:00:00Z"
+  },
+  {
+   "nr": 59,
+   "hash": "b9484c9b8f9fa46a9453a41008fc29bb5ac1a1e017b01afaa3f27bd40132e61f",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-18T16:30:00Z"
+  },
+  {
+   "nr": 58,
+   "hash": "60d7133f8ae54774692998d6488c3a6e1f85bda139b6095c2dc01fefd16b34f5",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-18T17:30:00Z"
+  },
+  {
+   "nr": 57,
+   "hash": "ba7f42fc84d2fafc3ce37bae6b824c06b01da8b055de45939b48ce3c063231ed",
+   "sport": "Fußball",
+   "kickoff_utc": "2027-01-09T14:30:00Z"
+  },
+  {
+   "nr": 56,
+   "hash": "eed009f230820be79381fb7c9d393f0ddba24e066f08b30432f4a76b792ec1a7",
+   "sport": "Fußball",
+   "kickoff_utc": "2026-12-26T15:00:00Z"
+  },
   {
    "nr": 55,
    "hash": "37f8411bbef5bc1dbda03f990f162bab3bb9489d7c61b625ed632b58b79bb278",
