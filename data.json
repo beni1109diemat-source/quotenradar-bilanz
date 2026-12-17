@@ -1,13 +1,13 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-16T23:30:48Z",
+ "generated_utc": "2026-12-17T04:47:07Z",
  "stats": {
   "tips": 55,
-  "settled": 35,
+  "settled": 36,
   "won": 6,
-  "hit_rate": 17.1,
-  "units": -10.7,
-  "roi": -30.6,
+  "hit_rate": 16.7,
+  "units": -11.7,
+  "roi": -32.5,
   "late": 0
  },
  "tips": [
@@ -27,7 +27,20 @@
    "nr": 53,
    "hash": "6d001f703b6c8f8989030df1bb2d5c5ea0515b46c9ed24de70ecbe593dce5c24",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-17T02:00:00Z"
+   "kickoff_utc": "2026-12-17T02:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-17T02:00:00Z",
+    "league": "NHL",
+    "match": "Colorado Avalanche – New York Islanders",
+    "odds": "4.50",
+    "pick": "Sieg New York Islanders (nach 60 Min.)",
+    "placed_utc": "2026-12-16T09:00:45Z",
+    "sport": "Eishockey"
+   },
+   "salt": "2dda0fd3616dac4cea22d99e1421762e",
+   "late": false,
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 52,
