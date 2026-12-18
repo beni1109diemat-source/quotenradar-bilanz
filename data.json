@@ -1,13 +1,13 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-17T23:30:38Z",
+ "generated_utc": "2026-12-18T02:46:06Z",
  "stats": {
   "tips": 65,
-  "settled": 38,
-  "won": 8,
-  "hit_rate": 21.1,
-  "units": -6.85,
-  "roi": -18.0,
+  "settled": 39,
+  "won": 9,
+  "hit_rate": 23.1,
+  "units": -3.95,
+  "roi": -10.1,
   "late": 0
  },
  "tips": [
@@ -45,7 +45,20 @@
    "nr": 60,
    "hash": "dd58583d70c691a7c265aba5ebfcf1d0f3e40e5e8d54e4d778003747e1ab4331",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-18T00:00:00Z"
+   "kickoff_utc": "2026-12-18T00:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-18T00:00:00Z",
+    "league": "NHL",
+    "match": "Washington Capitals – Detroit Red Wings",
+    "odds": "3.90",
+    "pick": "Sieg Detroit Red Wings (nach 60 Min.)",
+    "placed_utc": "2026-12-17T08:59:46Z",
+    "sport": "Eishockey"
+   },
+   "salt": "864bd8b647c91d20b0e0a303d7d22f11",
+   "late": false,
+   "result": "won",
+   "units": 2.9
   },
   {
    "nr": 59,
