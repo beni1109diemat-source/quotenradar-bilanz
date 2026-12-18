@@ -1,6 +1,6 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-18T21:15:03Z",
+ "generated_utc": "2026-12-18T23:30:03Z",
  "stats": {
   "tips": 67,
   "settled": 46,
@@ -221,7 +221,7 @@
    },
    "salt": "42e74aa8289224ae40a968800e1761cc",
    "late": false,
-   "result": "open"
+   "result": "none"
   },
   {
    "nr": 53,
@@ -295,7 +295,7 @@
    },
    "salt": "8276d0f862b9d28874fe7117b39dd218",
    "late": false,
-   "result": "open"
+   "result": "none"
   },
   {
    "nr": 49,
