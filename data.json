@@ -1,8 +1,8 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-18T02:46:06Z",
+ "generated_utc": "2026-12-18T09:00:37Z",
  "stats": {
-  "tips": 65,
+  "tips": 67,
   "settled": 39,
   "won": 9,
   "hit_rate": 23.1,
@@ -11,6 +11,18 @@
   "late": 0
  },
  "tips": [
+  {
+   "nr": 67,
+   "hash": "56c4fcfaec790dc536f8ef0579d896ea34200f042181aab632b5f0cd1a9cbaa8",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-19T00:00:00Z"
+  },
+  {
+   "nr": 66,
+   "hash": "9df00e82bcbf0df30cfbf9c337ff8f38d8034e391a0764cdadf786fa52572f4f",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-19T03:00:00Z"
+  },
   {
    "nr": 65,
    "hash": "13105389a10de1f0dd7a6e23067bdf2911a7a898da2b515479581c835dc9c375",
