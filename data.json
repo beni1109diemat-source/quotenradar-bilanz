@@ -1,13 +1,13 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-18T17:00:04Z",
+ "generated_utc": "2026-12-18T19:15:37Z",
  "stats": {
   "tips": 67,
-  "settled": 39,
+  "settled": 42,
   "won": 9,
-  "hit_rate": 23.1,
-  "units": -3.95,
-  "roi": -10.1,
+  "hit_rate": 21.4,
+  "units": -6.95,
+  "roi": -16.5,
   "late": 0
  },
  "tips": [
@@ -39,13 +39,26 @@
    },
    "salt": "58423f9e2f9a3441ba6c7ce173bd2e72",
    "late": false,
-   "result": "open"
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 64,
    "hash": "7cfd9ab5ac22d7a3de18781dd65a40cf4891624c858c7c1ea2df352b6e2c9f51",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-18T18:30:00Z"
+   "kickoff_utc": "2026-12-18T18:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-18T18:30:00Z",
+    "league": "DEL",
+    "match": "Eisbaren Berlin – Nuremberg Ice Tigers",
+    "odds": "4.50",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-17T08:59:46Z",
+    "sport": "Eishockey"
+   },
+   "salt": "c5fa3217bdf254dbac4bbcc383ba59fa",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 63,
@@ -99,7 +112,8 @@
    },
    "salt": "3b2dad06b34b9cadc10d38b1988ae53a",
    "late": false,
-   "result": "open"
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 60,
@@ -136,13 +150,26 @@
    },
    "salt": "6ac61f36aca7a81404edb99aaa936504",
    "late": false,
-   "result": "open"
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 58,
    "hash": "60d7133f8ae54774692998d6488c3a6e1f85bda139b6095c2dc01fefd16b34f5",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-18T17:30:00Z"
+   "kickoff_utc": "2026-12-18T17:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-18T17:30:00Z",
+    "league": "Liiga",
+    "match": "Tappara Tampere – KalPa Hockey",
+    "odds": "4.75",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-17T08:59:46Z",
+    "sport": "Eishockey"
+   },
+   "salt": "518e235f08a0691e6cdb35de9dc3ef0e",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 57,
@@ -160,13 +187,37 @@
    "nr": 55,
    "hash": "37f8411bbef5bc1dbda03f990f162bab3bb9489d7c61b625ed632b58b79bb278",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-18T18:30:00Z"
+   "kickoff_utc": "2026-12-18T18:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-18T18:30:00Z",
+    "league": "DEL",
+    "match": "Augsburger Panther – Krefeld Pinguine",
+    "odds": "4.50",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-16T09:00:45Z",
+    "sport": "Eishockey"
+   },
+   "salt": "e26e82f3835214da3175cc84d7ffbf70",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 54,
    "hash": "eb196564c268c7b31275c866e9cac18ff02cef036ed467985668059fd63e4023",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-18T18:30:00Z"
+   "kickoff_utc": "2026-12-18T18:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-18T18:30:00Z",
+    "league": "DEL",
+    "match": "Straubing Tigers – Fischtown Pinguins",
+    "odds": "3.50",
+    "pick": "Sieg Fischtown Pinguins (nach 60 Min.)",
+    "placed_utc": "2026-12-16T09:00:45Z",
+    "sport": "Eishockey"
+   },
+   "salt": "42e74aa8289224ae40a968800e1761cc",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 53,
@@ -228,7 +279,19 @@
    "nr": 50,
    "hash": "fcc0d592b359c86a218ead442de603695521c33da5a222a918f895963259b55e",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-18T18:30:00Z"
+   "kickoff_utc": "2026-12-18T18:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-18T18:30:00Z",
+    "league": "DEL",
+    "match": "Straubing Tigers – Fischtown Pinguins",
+    "odds": "4.50",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-16T09:00:45Z",
+    "sport": "Eishockey"
+   },
+   "salt": "8276d0f862b9d28874fe7117b39dd218",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 49,
