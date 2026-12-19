@@ -1,8 +1,8 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-19T06:01:01Z",
+ "generated_utc": "2026-12-19T08:59:05Z",
  "stats": {
-  "tips": 67,
+  "tips": 78,
   "settled": 48,
   "won": 10,
   "hit_rate": 20.8,
@@ -11,6 +11,72 @@
   "late": 0
  },
  "tips": [
+  {
+   "nr": 78,
+   "hash": "43c858e5b4d2d083cd0ff9ed835865467904b753e91b504367f3e0aca3adc468",
+   "sport": "Fußball",
+   "kickoff_utc": "2027-01-19T17:45:00Z"
+  },
+  {
+   "nr": 77,
+   "hash": "2ef61b062e8cc82e412ba477ad734e0b3ee25cbedf6f8b5c9b15076845602a1e",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-20T13:00:00Z"
+  },
+  {
+   "nr": 76,
+   "hash": "47e8a77afcfea507746076284c3b0d4dc0d4021a9dd389b012ec044698cca8b6",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-19T15:00:00Z"
+  },
+  {
+   "nr": 75,
+   "hash": "26d8e317701b058205f7910dc42e880fc6925f3c0d7916446ca586da5168862d",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-20T18:00:00Z"
+  },
+  {
+   "nr": 74,
+   "hash": "5005b065dd1db4cfdcbec6b1f494dca46d7727539af0f513a6aad6d7efdb1479",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-19T18:00:00Z"
+  },
+  {
+   "nr": 73,
+   "hash": "655b6f8e6ad4bb5229c4bcf9348dcb5330dc9fccb81abe6bc3f5bb95f8be411b",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-20T15:30:00Z"
+  },
+  {
+   "nr": 72,
+   "hash": "67d8262bfda82b895901d1801e364807c0713095cc9dd559a0a190b04d41326f",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-20T13:00:00Z"
+  },
+  {
+   "nr": 71,
+   "hash": "9c76978e989b7b780a5c8592ce4b362aaa35346a3b161b984574215ffd7781c8",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-19T15:00:00Z"
+  },
+  {
+   "nr": 70,
+   "hash": "59bb9117f7f6a6013d7552982c7951a79e9cd824c4e5fbb7ebdb18d57358ed61",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-19T15:00:00Z"
+  },
+  {
+   "nr": 69,
+   "hash": "5651448a8c340116cfd1f826116543e41c02b204b40086ebe1d01b9f4ea6ad81",
+   "sport": "Eishockey",
+   "kickoff_utc": "2026-12-19T15:00:00Z"
+  },
+  {
+   "nr": 68,
+   "hash": "7d19a7a2f42271b515a14aadfdf92c05247c737911c862234b413a0e152811ad",
+   "sport": "Fußball",
+   "kickoff_utc": "2026-12-19T17:30:00Z"
+  },
   {
    "nr": 67,
    "hash": "56c4fcfaec790dc536f8ef0579d896ea34200f042181aab632b5f0cd1a9cbaa8",
