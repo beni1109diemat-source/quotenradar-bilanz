@@ -1,13 +1,13 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-19T02:46:11Z",
+ "generated_utc": "2026-12-19T06:01:01Z",
  "stats": {
   "tips": 67,
-  "settled": 47,
+  "settled": 48,
   "won": 10,
-  "hit_rate": 21.3,
-  "units": -7.2,
-  "roi": -15.3,
+  "hit_rate": 20.8,
+  "units": -8.2,
+  "roi": -17.1,
   "late": 0
  },
  "tips": [
@@ -34,7 +34,20 @@
    "nr": 66,
    "hash": "9df00e82bcbf0df30cfbf9c337ff8f38d8034e391a0764cdadf786fa52572f4f",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-19T03:00:00Z"
+   "kickoff_utc": "2026-12-19T03:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-19T03:00:00Z",
+    "league": "NHL",
+    "match": "Vegas Golden Knights – New York Islanders",
+    "odds": "3.75",
+    "pick": "Sieg New York Islanders (nach 60 Min.)",
+    "placed_utc": "2026-12-18T09:00:45Z",
+    "sport": "Eishockey"
+   },
+   "salt": "9ef96e6329b30cc6d8c316db543e2ba8",
+   "late": false,
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 65,
