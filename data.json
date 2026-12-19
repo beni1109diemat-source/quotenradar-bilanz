@@ -1,13 +1,13 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-19T19:40:03Z",
+ "generated_utc": "2026-12-19T20:45:06Z",
  "stats": {
   "tips": 78,
-  "settled": 53,
+  "settled": 54,
   "won": 13,
-  "hit_rate": 24.5,
-  "units": -0.7,
-  "roi": -1.3,
+  "hit_rate": 24.1,
+  "units": -1.7,
+  "roi": -3.1,
   "late": 0
  },
  "tips": [
@@ -64,7 +64,8 @@
    },
    "salt": "64afd3297c288386b773f893c2b06cc1",
    "late": false,
-   "result": "open"
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 73,
