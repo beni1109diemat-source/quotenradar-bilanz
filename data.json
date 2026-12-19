@@ -1,13 +1,13 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-18T23:30:03Z",
+ "generated_utc": "2026-12-19T02:46:11Z",
  "stats": {
   "tips": 67,
-  "settled": 46,
+  "settled": 47,
   "won": 10,
-  "hit_rate": 21.7,
-  "units": -6.2,
-  "roi": -13.5,
+  "hit_rate": 21.3,
+  "units": -7.2,
+  "roi": -15.3,
   "late": 0
  },
  "tips": [
@@ -15,7 +15,20 @@
    "nr": 67,
    "hash": "56c4fcfaec790dc536f8ef0579d896ea34200f042181aab632b5f0cd1a9cbaa8",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-19T00:00:00Z"
+   "kickoff_utc": "2026-12-19T00:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-19T00:00:00Z",
+    "league": "NHL",
+    "match": "Philadelphia Flyers – Detroit Red Wings",
+    "odds": "3.45",
+    "pick": "Sieg Detroit Red Wings (nach 60 Min.)",
+    "placed_utc": "2026-12-18T09:00:45Z",
+    "sport": "Eishockey"
+   },
+   "salt": "deb0deb1debf11c8c00091c1b2bc19e7",
+   "late": false,
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 66,
