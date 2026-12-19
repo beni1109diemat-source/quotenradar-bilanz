@@ -1,13 +1,13 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-19T17:45:03Z",
+ "generated_utc": "2026-12-19T18:01:03Z",
  "stats": {
   "tips": 78,
-  "settled": 50,
-  "won": 10,
-  "hit_rate": 20.0,
-  "units": -10.2,
-  "roi": -20.4,
+  "settled": 52,
+  "won": 12,
+  "hit_rate": 23.1,
+  "units": -3.7,
+  "roi": -7.1,
   "late": 0
  },
  "tips": [
@@ -52,7 +52,19 @@
    "nr": 74,
    "hash": "5005b065dd1db4cfdcbec6b1f494dca46d7727539af0f513a6aad6d7efdb1479",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-19T18:00:00Z"
+   "kickoff_utc": "2026-12-19T18:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-19T18:00:00Z",
+    "league": "NHL",
+    "match": "Florida Panthers – Calgary Flames",
+    "odds": "4.50",
+    "pick": "Sieg Calgary Flames (nach 60 Min.)",
+    "placed_utc": "2026-12-19T08:59:13Z",
+    "sport": "Eishockey"
+   },
+   "salt": "64afd3297c288386b773f893c2b06cc1",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 73,
@@ -101,7 +113,8 @@
    },
    "salt": "c0c0ddf889fe4eea93a61c63c804b054",
    "late": false,
-   "result": "open"
+   "result": "won",
+   "units": 3.25
   },
   {
    "nr": 69,
@@ -119,7 +132,8 @@
    },
    "salt": "b9205d3f75e4b7685e9afb143c79098a",
    "late": false,
-   "result": "open"
+   "result": "won",
+   "units": 3.25
   },
   {
    "nr": 68,
