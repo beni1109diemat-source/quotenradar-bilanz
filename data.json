@@ -1,6 +1,6 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-19T08:59:05Z",
+ "generated_utc": "2026-12-19T16:13:01Z",
  "stats": {
   "tips": 78,
   "settled": 48,
@@ -27,7 +27,19 @@
    "nr": 76,
    "hash": "47e8a77afcfea507746076284c3b0d4dc0d4021a9dd389b012ec044698cca8b6",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-19T15:00:00Z"
+   "kickoff_utc": "2026-12-19T15:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-19T15:00:00Z",
+    "league": "Liiga",
+    "match": "Assat Pori – Kiekko-Espoo",
+    "odds": "4.00",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-19T08:59:13Z",
+    "sport": "Eishockey"
+   },
+   "salt": "4385d747894c476d5b3a739b677ec272",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 75,
@@ -57,19 +69,55 @@
    "nr": 71,
    "hash": "9c76978e989b7b780a5c8592ce4b362aaa35346a3b161b984574215ffd7781c8",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-19T15:00:00Z"
+   "kickoff_utc": "2026-12-19T15:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-19T15:00:00Z",
+    "league": "Liiga",
+    "match": "KalPa Hockey – Tappara Tampere",
+    "odds": "4.25",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-19T08:59:13Z",
+    "sport": "Eishockey"
+   },
+   "salt": "af7c518d6efc041e23d2dce59602780c",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 70,
    "hash": "59bb9117f7f6a6013d7552982c7951a79e9cd824c4e5fbb7ebdb18d57358ed61",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-19T15:00:00Z"
+   "kickoff_utc": "2026-12-19T15:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-19T15:00:00Z",
+    "league": "Liiga",
+    "match": "Vaasan Sport – Karpat Oulu",
+    "odds": "4.25",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-19T08:59:13Z",
+    "sport": "Eishockey"
+   },
+   "salt": "c0c0ddf889fe4eea93a61c63c804b054",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 69,
    "hash": "5651448a8c340116cfd1f826116543e41c02b204b40086ebe1d01b9f4ea6ad81",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-19T15:00:00Z"
+   "kickoff_utc": "2026-12-19T15:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-19T15:00:00Z",
+    "league": "Liiga",
+    "match": "KooKoo – Pelicans Lahti",
+    "odds": "4.25",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-19T08:59:13Z",
+    "sport": "Eishockey"
+   },
+   "salt": "b9205d3f75e4b7685e9afb143c79098a",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 68,
