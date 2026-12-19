@@ -1,13 +1,13 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-19T16:58:04Z",
+ "generated_utc": "2026-12-19T17:45:03Z",
  "stats": {
   "tips": 78,
-  "settled": 48,
+  "settled": 50,
   "won": 10,
-  "hit_rate": 20.8,
-  "units": -8.2,
-  "roi": -17.1,
+  "hit_rate": 20.0,
+  "units": -10.2,
+  "roi": -20.4,
   "late": 0
  },
  "tips": [
@@ -39,7 +39,8 @@
    },
    "salt": "4385d747894c476d5b3a739b677ec272",
    "late": false,
-   "result": "open"
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 75,
@@ -81,7 +82,8 @@
    },
    "salt": "af7c518d6efc041e23d2dce59602780c",
    "late": false,
-   "result": "open"
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 70,
@@ -123,7 +125,19 @@
    "nr": 68,
    "hash": "7d19a7a2f42271b515a14aadfdf92c05247c737911c862234b413a0e152811ad",
    "sport": "Fußball",
-   "kickoff_utc": "2026-12-19T17:30:00Z"
+   "kickoff_utc": "2026-12-19T17:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-19T17:30:00Z",
+    "league": "Bundesliga",
+    "match": "RB Leipzig – Borussia Dortmund",
+    "odds": "4.00",
+    "pick": "Unter 2,5 Tore",
+    "placed_utc": "2026-12-19T08:59:08Z",
+    "sport": "Fußball"
+   },
+   "salt": "bc38428d87816ff05c766f6914aad132",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 67,
