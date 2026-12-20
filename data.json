@@ -1,13 +1,13 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-20T16:40:44Z",
+ "generated_utc": "2026-12-20T18:15:44Z",
  "stats": {
   "tips": 78,
-  "settled": 58,
+  "settled": 59,
   "won": 13,
-  "hit_rate": 22.4,
-  "units": -5.7,
-  "roi": -9.8,
+  "hit_rate": 22.0,
+  "units": -6.7,
+  "roi": -11.4,
   "late": 0
  },
  "tips": [
@@ -59,7 +59,19 @@
    "nr": 75,
    "hash": "26d8e317701b058205f7910dc42e880fc6925f3c0d7916446ca586da5168862d",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-20T18:00:00Z"
+   "kickoff_utc": "2026-12-20T18:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-20T18:00:00Z",
+    "league": "DEL",
+    "match": "Lowen Frankfurt – Grizzlys Wolfsburg",
+    "odds": "4.25",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-19T08:59:13Z",
+    "sport": "Eishockey"
+   },
+   "salt": "c9c388839bc1ee313131966e4ceedb8c",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 74,
@@ -96,7 +108,8 @@
    },
    "salt": "86b4cf87ed95cb9feb63908eeef0dd55",
    "late": false,
-   "result": "open"
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 72,
