@@ -1,13 +1,13 @@
 {
  "start_utc": "2026-12-04T18:03:54Z",
- "generated_utc": "2026-12-19T21:55:15Z",
+ "generated_utc": "2026-12-20T15:48:31Z",
  "stats": {
   "tips": 78,
-  "settled": 54,
+  "settled": 56,
   "won": 13,
-  "hit_rate": 24.1,
-  "units": -1.7,
-  "roi": -3.1,
+  "hit_rate": 23.2,
+  "units": -3.7,
+  "roi": -6.6,
   "late": 0
  },
  "tips": [
@@ -21,7 +21,20 @@
    "nr": 77,
    "hash": "2ef61b062e8cc82e412ba477ad734e0b3ee25cbedf6f8b5c9b15076845602a1e",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-20T13:00:00Z"
+   "kickoff_utc": "2026-12-20T13:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-20T13:00:00Z",
+    "league": "DEL",
+    "match": "Eisbaren Berlin – ERC Ingolstadt",
+    "odds": "4.75",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-19T08:59:13Z",
+    "sport": "Eishockey"
+   },
+   "salt": "8a2cb6f193a0ad0a146124bbc058eebb",
+   "late": false,
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 76,
@@ -71,13 +84,38 @@
    "nr": 73,
    "hash": "655b6f8e6ad4bb5229c4bcf9348dcb5330dc9fccb81abe6bc3f5bb95f8be411b",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-20T15:30:00Z"
+   "kickoff_utc": "2026-12-20T15:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-20T15:30:00Z",
+    "league": "DEL",
+    "match": "Schwenninger Wild Wings – Iserlohn Roosters",
+    "odds": "4.50",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-19T08:59:13Z",
+    "sport": "Eishockey"
+   },
+   "salt": "86b4cf87ed95cb9feb63908eeef0dd55",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 72,
    "hash": "67d8262bfda82b895901d1801e364807c0713095cc9dd559a0a190b04d41326f",
    "sport": "Eishockey",
-   "kickoff_utc": "2026-12-20T13:00:00Z"
+   "kickoff_utc": "2026-12-20T13:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-20T13:00:00Z",
+    "league": "Liiga",
+    "match": "Jokerit Helsinki – SaiPa Lappeenranta",
+    "odds": "4.25",
+    "pick": "Unentschieden (nach 60 Min.)",
+    "placed_utc": "2026-12-19T08:59:13Z",
+    "sport": "Eishockey"
+   },
+   "salt": "8b17e3a8ebf2dd99a8169f58f3159203",
+   "late": false,
+   "result": "lost",
+   "units": -1.0
   },
   {
    "nr": 71,
@@ -733,7 +771,19 @@
    "nr": 35,
    "hash": "c1b76f3a90229ae66d63471c54940e979ef4ec4b5d1df59af9bf739def0bff46",
    "sport": "Fußball",
-   "kickoff_utc": "2026-12-20T14:30:00Z"
+   "kickoff_utc": "2026-12-20T14:30:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-20T14:30:00Z",
+    "league": "Bundesliga",
+    "match": "SC Freiburg – VfB Stuttgart",
+    "odds": "4.00",
+    "pick": "Unentschieden",
+    "placed_utc": "2026-12-13T08:58:12Z",
+    "sport": "Fußball"
+   },
+   "salt": "e472ecaaac709726754d9b82a1a45717",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 34,
@@ -815,7 +865,19 @@
    "nr": 30,
    "hash": "3f3b17de9b244ea055e3949eb7800a1f0103d51f3ce3bddc5bfaaaebd5a96e1c",
    "sport": "Fußball",
-   "kickoff_utc": "2026-12-20T14:00:00Z"
+   "kickoff_utc": "2026-12-20T14:00:00Z",
+   "record": {
+    "kickoff_utc": "2026-12-20T14:00:00Z",
+    "league": "Serie A",
+    "match": "Torino – Cagliari",
+    "odds": "3.30",
+    "pick": "Unentschieden",
+    "placed_utc": "2026-12-12T08:58:43Z",
+    "sport": "Fußball"
+   },
+   "salt": "55488ff33a2f0467e692799c4024a296",
+   "late": false,
+   "result": "open"
   },
   {
    "nr": 29,
